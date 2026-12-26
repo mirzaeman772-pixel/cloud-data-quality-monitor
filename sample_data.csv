@@ -1,0 +1,11 @@
+Employee_ID,Name,Department,Email,Salary
+101,Sarah,IT,sarah@example.com,75000
+102,James,Finance,james@example.com,65000
+103,,HR,alex@example.com,58000
+104,Maria,Marketing,maria@example.com,-5000
+105,Ahmed,IT,ahmed@example.com,85000
+106,Sophia,HR,sophiaexample.com,62000
+107,Daniel,Finance,daniel@example.com,72000
+101,Sarah,IT,sarah@example.com,75000
+109,Ayesha,,ayesha@example.com,68000
+110,David,IT,david@example.com,91000
